@@ -30,7 +30,7 @@ graph TB
 ```
 
 ## DB ERD
-![ERD](/docs/DB%20ERD.png)
+<img width="600" height="700" alt="Image" src="https://github.com/user-attachments/assets/bcd7bce1-d4b5-4912-aa45-326d50f71b7f" />
 
 ## 레이어 구조
 
